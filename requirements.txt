@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+torch
+pymongo
+python-dotenv
+cryptography
